@@ -1,0 +1,16 @@
+# Logs
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.swp
+
+# Local env overrides
+.env
+
+# Docker Desktop generated
+.docker/
